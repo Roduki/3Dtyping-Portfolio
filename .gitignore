@@ -1,0 +1,10 @@
+# OSやエディタが作るもの
+.DS_Store
+Thumbs.db
+desktop.ini
+.vs/
+.vscode/
+.idea/
+
+# 配布用のまとめファイル
+*.zip
