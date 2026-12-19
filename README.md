@@ -76,3 +76,4 @@
 | フォント | Noto Sans JP、衡山毛筆フォント |
 | BGM | 「サイバー・ストーリー」MAKOOTO（OpenTracks／旧DOVA-SYNDROME） |
 | 効果音の一部 | [OtoLogic](https://otologic.jp/)（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)） |
+- 画面の画像に写っている動画：Eve のミュージックビデオ（[使用ガイドライン](https://eveofficial.com/news/20170901131854238.html)）
